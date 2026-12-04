@@ -1,0 +1,6 @@
+{
+  "name": "Kunci Privat & Algoritma AES — Presentasi Jaringan Komputer",
+  "description": "Web presentasi interaktif bertema ketenangan luar angkasa untuk materi Konsep Kunci Privat dan Algoritma AES (13 slide, catatan pembicara, 3 sesi).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
